@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trakt</title>
+<p>Вернитесь в приложение.</p>
+<p><a id="open">Открыть приложение</a></p>
+<script>
+  // запасной вариант, если App Link не сработал сам
+  document.getElementById("open").href =
+    "intent://" + location.host + location.pathname + location.search +
+    "#Intent;scheme=https;package=com.example.movietracker;end";
+</script>
