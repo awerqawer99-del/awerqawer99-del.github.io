@@ -5,7 +5,7 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.example.movietracker",
+      "package_name": "com.example.movies",
       "sha256_cert_fingerprints": [
         "14:3A:4D:1F:B7:B9:7E:83:20:D4:86:87:31:B9:72:E5:C3:F6:8D:9D:69:15:31:86:4A:7D:8A:A9:5F:93:5B:E1"
       ]
